@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Error Handling</title>
+</head>
+
+<body>
+
+    <h1>JavaScript Error Handling</h1>
+
+    <p id="output"></p>
+
+    <script>
+
+        let result = "";
+
+        try {
+
+            let age = 15;
+
+            if (age < 18) {
+
+                throw new Error("You are not eligible");
+
+            }
+
+            result = "You are eligible";
+
+        }
+        catch (error) {
+
+            result = "Error: " + error.message;
+
+        }
+        finally {
+
+            result += "<br>Program completed";
+
+        }
+
+        document.getElementById("output").innerHTML = result;
+
+    </script>
+
+</body>
+
+</html>
